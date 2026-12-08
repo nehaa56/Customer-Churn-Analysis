@@ -66,15 +66,25 @@ This project uses **Python, SQL, and Power BI** to explore customer data, perfor
 Customer-Churn-Analysis/
 │
 ├── 01_Dataset/
+│   ├── Churn_Unclean_Project.xlsx
+│   └── Clean_Churn_Data.xlsx
+│
 ├── 02_Python/
+│   └── Churn_Dataset_Cleaning.ipynb
+│
 ├── 03_SQL/
+│   └── customer_churn.sql
+│
 ├── 04_PowerBI/
-│   ├── customer_churn_dashboard.pbix
+│   ├── churn_dataset_analysis_project.pbix
 │   └── dashboard_preview.png
+│
 ├── 05_Documentation/
+│   ├── Churn_Dataset_Cleaning.pdf
+│   └── Complete_Project_Flow.docx
 │
 ├── README.md
-└── .gitignore
+
 ```
 
 ## 💡 Skills Demonstrated
